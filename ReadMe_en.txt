@@ -15,3 +15,23 @@ This script has been tested on Windows2012Server_x64, Windows2019Server_x64 and 
 All these movements are recorded.
 
 You can send an e-mail to ask your questions about the subject.
+
+
+Strengths:
+1. Protects against brute force attacks
+2. Automatic IP blocking system
+3. Temporary and permanent blocking options
+4. Whitelist support
+Detailed registration system
+
+Areas of Use:
+1. RDP (Remote Desktop) security
+2. Windows Server systems
+3. Corporate network security
+4. Protection of critical systems
+
+Important Features:
+1. More than 50 incorrect logins in 24 hours = Permanent ban
+2. Less than 50 incorrect entries = Temporary blocking (6 hours)
+3. Automatic check every 10 minutes
+4. Whitelist for trusted IPs
